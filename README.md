@@ -1,2 +1,2 @@
 # Statathon
-An AI-powered prototype that transforms India’s National Classification of Occupations (NCO-2015) from static PDF lookups into an intelligent semantic search system.
+An AI-powered semantic search platform designed to modernize access to India's National Classification of Occupations (NCO-2015). Instead of relying on traditional static PDF lookups and keyword-based searches, the system enables users to discover relevant occupations through intelligent, context-aware semantic search, making occupational information more accessible, accurate, and user-friendly.
